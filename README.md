@@ -1,6 +1,6 @@
 # DevOps / Cloud / Network Automation — Mini-Project Track
 
-30 project assignments, 6 tracks × 5 projects each. Every project is scoped to **under 20 hours of focused work** on purpose — the goal is breadth and reps, not one heroic build. Each one isolates a small set of production-relevant concepts, mirrors a scenario an engineer would actually get paged for, and produces something you can write up and post.
+35 project assignments, 7 tracks × 5 projects each. Every project is scoped to **under 20 hours of focused work** on purpose — the goal is breadth and reps, not one heroic build. Each one isolates a small set of production-relevant concepts, mirrors a scenario an engineer would actually get paged for, and produces something you can write up and post.
 
 ## Tracks
 
@@ -12,6 +12,7 @@
 | Network Automation | Config-as-code for network devices, drift, compliance | [network-automation/README.md](network-automation/README.md) |
 | DevSecOps | Shift-left security, secrets, hardening, IAM audit | [devsecops/README.md](devsecops/README.md) |
 | IaC (Terraform) | Reusable modules, state, multi-env, policy as code | [iac-terraform/README.md](iac-terraform/README.md) |
+| Business Automations | Zero-cost business process automation with measured impact | [production-grade-automations/README.md](production-grade-automations/README.md) |
 
 ## How each project is structured
 
