@@ -5,6 +5,10 @@
     interface ethernet-1/2 {
         admin-state enable
     }
+    interface ethernet-1/3 {
+        description undocumented-manual-change
+        admin-state enable
+    }
     interface mgmt0 {
         admin-state enable
         subinterface 0 {
